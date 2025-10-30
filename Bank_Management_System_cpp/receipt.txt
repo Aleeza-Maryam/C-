@@ -1,0 +1,12 @@
+Account Number: 1
+Transaction Type: deposit
+Amount: 500
+-----------------------------
+Account Number: 123456789
+Transaction Type: Withrawal
+Amount: 5000
+-----------------------------
+Account Number: 12
+Transaction Type: deposit
+Amount: 12000
+-----------------------------
